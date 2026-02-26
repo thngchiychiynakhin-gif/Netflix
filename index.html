@@ -54,7 +54,7 @@
             border: none;
             background: #000;
         }
-        /* Responsive untuk semua ukuran */
+        
         @media (max-width: 640px) {
             .header {
                 padding: 8px 12px;
@@ -63,7 +63,7 @@
                 font-size: 16px;
             }
         }
-        /* Landscape mode */
+        
         @media (orientation: landscape) and (max-height: 500px) {
             .header {
                 padding: 6px 10px;
@@ -72,7 +72,7 @@
                 font-size: 14px;
             }
         }
-        /* Support untuk notch (iPhone) dan status bar (Android) */
+        
         @supports (padding: max(0px)) {
             body {
                 padding-left: max(0px, env(safe-area-inset-left));
@@ -93,12 +93,7 @@
             <h1>🎬 Netflix</h1>
         </div>
         <div class="iframe-container">
-            <iframe 
-                src="https://lookerstudio.google.com/embed/reporting/870adf27-baf7-4f89-91f1-db579c572524/page/aqnpF"
-                allowfullscreen
-                allow="fullscreen; clipboard-write; clipboard-read; xr-spatial-tracking"
-                sandbox="allow-same-origin allow-scripts allow-popups allow-forms allow-top-navigation-by-user-activation">
-            </iframe>
+            <iframe width="600" height="450" src="https://lookerstudio.google.com/embed/reporting/870adf27-baf7-4f89-91f1-db579c572524/page/aqnpF" frameborder="0" style="border:0" allowfullscreen sandbox="allow-storage-access-by-user-activation allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"></iframe>
         </div>
     </div>
 </body>
